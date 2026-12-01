@@ -1,0 +1,74 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_Price,City
+ORD-0001,2026-01-21,Mechanical Keyboard,Accessories,1,2200.0,Bengaluru
+ORD-0002,2026-02-08,USB-C Hub,Accessories,2,1710.0,Delhi
+ORD-0003,2026-03-14,Wireless Mouse,Accessories,1,617.5,Bengaluru
+ORD-0004,2026-04-08,Water Bottle,Lifestyle,1,400.0,Coimbatore
+ORD-0005,2026-05-21,Water Bottle,Lifestyle,7,400.0,Mumbai
+ORD-0006,2026-06-19,Notebook,Stationery,1,90.0,Coimbatore
+ORD-0007,2026-01-14,Pen Set,Stationery,5,150.0,Bengaluru
+ORD-0008,2026-02-25,Pen Set,Stationery,2,142.5,Mumbai
+ORD-0009,2026-03-04,Pen Set,Stationery,6,150.0,Chennai
+ORD-0010,2026-04-24,Desk Lamp,Furniture,2,997.5,Chennai
+ORD-0011,2026-05-18,Notebook,Stationery,6,90.0,Coimbatore
+ORD-0012,2026-06-03,Wireless Mouse,Accessories,4,650.0,Chennai
+ORD-0013,2026-01-08,Mechanical Keyboard,Accessories,7,,Mumbai
+ORD-0014,2026-02-21,Pen Set,Stationery,3,150.0,Hyderabad
+ORD-0015,2026-03-07,Notebook,Stationery,2,90.0,Delhi
+ORD-0016,2026-04-24,Laptop Stand,Accessories,3,1260.0,Mumbai
+ORD-0017,2026-05-09,Water Bottle,Lifestyle,4,400.0,Chennai
+ORD-0018,2026-06-08,Wireless Mouse,Accessories,6,682.5,Hyderabad
+ORD-0019,2026-01-03,Laptop Stand,Accessories,6,1200.0,Coimbatore
+ORD-0020,2026-02-16,Office Chair,Furniture,8,6500.0,Hyderabad
+ORD-0021,2026-03-05,Laptop Stand,Accessories,5,1260.0,Delhi
+ORD-0022,2026-04-13,Pen Set,Stationery,4,150.0,Delhi
+ORD-0023,2026-05-16,Mechanical Keyboard,Accessories,1,2090.0,Bengaluru
+ORD-0024,2026-06-21,USB-C Hub,Accessories,7,1710.0,Mumbai
+ORD-0025,2026-01-13,Backpack,Lifestyle,8,1450.0,Delhi
+ORD-0026,2026-02-01,Mechanical Keyboard,Accessories,5,2200.0,Chennai
+ORD-0027,2026-03-10,Office Chair,Furniture,3,6825.0,Chennai
+ORD-0028,2026-04-24,Notebook,Stationery,3,85.5,Coimbatore
+ORD-0029,2026-05-10,Water Bottle,Lifestyle,4,400.0,Hyderabad
+ORD-0030,2026-06-25,USB-C Hub,Accessories,1,1800.0,Mumbai
+ORD-0031,2026-01-01,Mechanical Keyboard,Accessories,6,2200.0,Bengaluru
+ORD-0032,2026-02-02,Laptop Stand,Accessories,2,1140.0,
+ORD-0033,2026-03-16,Mechanical Keyboard,Accessories,3,2200.0,Coimbatore
+ORD-0034,2026-04-16,Water Bottle,Lifestyle,3,400.0,Delhi
+ORD-0035,2026-05-20,Office Chair,Furniture,4,6500.0,Coimbatore
+ORD-0036,2026-06-10,Office Chair,Furniture,6,6825.0,Delhi
+ORD-0037,2026-01-15,Mechanical Keyboard,Accessories,4,2200.0,Chennai
+ORD-0038,2026-02-11,Wireless Mouse,Accessories,4,650.0,Chennai
+ORD-0039,2026-03-03,Wireless Mouse,Accessories,4,617.5,Chennai
+ORD-0040,2026-04-11,Mechanical Keyboard,Accessories,4,2200.0,Coimbatore
+ORD-0041,2026-05-16,Laptop Stand,Accessories,3,1260.0,Bengaluru
+ORD-0042,2026-06-26,Desk Lamp,Furniture,7,950.0,Chennai
+ORD-0043,2026-01-04,Office Chair,Furniture,6,6825.0,Mumbai
+ORD-0044,2026-02-15,Wireless Mouse,Accessories,2,617.5,Mumbai
+ORD-0045,2026-03-24,Pen Set,Stationery,2,150.0,Bengaluru
+ORD-0046,2026-04-07,Water Bottle,Lifestyle,8,400.0,Mumbai
+ORD-0047,2026-05-06,Notebook,Stationery,8,90.0,Chennai
+ORD-0048,2026-06-15,Water Bottle,Lifestyle,2,380.0,Coimbatore
+ORD-0049,2026-01-18,Wireless Mouse,Accessories,2,650.0,Bengaluru
+ORD-0050,2026-02-14,Desk Lamp,Furniture,8,950.0,Mumbai
+ORD-0051,2026-03-02,USB-C Hub,Accessories,7,1710.0,Mumbai
+ORD-0052,2026-04-09,Desk Lamp,Furniture,5,997.5,Coimbatore
+ORD-0053,2026-05-24,Water Bottle,Lifestyle,8,400.0,Bengaluru
+ORD-0054,2026-06-10,Laptop Stand,Accessories,1,1140.0,Coimbatore
+ORD-0055,2026-01-11,Wireless Mouse,Accessories,1,682.5,Delhi
+ORD-0056,2026-02-17,USB-C Hub,Accessories,1,1710.0,Bengaluru
+ORD-0057,2026-03-03,Backpack,Lifestyle,2,1450.0,Mumbai
+ORD-0058,2026-04-04,Backpack,Lifestyle,4,1377.5,Delhi
+ORD-0059,2026-05-03,Office Chair,Furniture,6,6500.0,Bengaluru
+ORD-0060,2026-06-22,Pen Set,Stationery,4,150.0,Mumbai
+ORD-0061,2026-01-05,Notebook,Stationery,8,90.0,Chennai
+ORD-0062,2026-02-01,Desk Lamp,Furniture,2,902.5,Delhi
+ORD-0063,2026-03-07,Water Bottle,Lifestyle,5,400.0,Hyderabad
+ORD-0064,2026-04-03,Laptop Stand,Accessories,6,1200.0,Bengaluru
+ORD-0065,2026-05-15,Water Bottle,Lifestyle,5,380.0,Coimbatore
+ORD-0066,2026-06-27,Water Bottle,Lifestyle,5,380.0,Bengaluru
+ORD-0067,2026-01-09,Mechanical Keyboard,Accessories,2,2200.0,Hyderabad
+ORD-0068,2026-02-10,Backpack,Lifestyle,4,1450.0,Bengaluru
+ORD-0069,2026-03-22,Notebook,Stationery,8,90.0,Chennai
+ORD-0070,2026-04-03,Office Chair,Furniture,5,6175.0,Chennai
+ORD-0071,2026-05-11,USB-C Hub,Accessories,5,1800.0,Coimbatore
+ORD-0072,2026-06-15,Water Bottle,Lifestyle,7,380.0,Chennai
+ORD-0006,2026-06-19,Notebook,Stationery,1,90.0,Coimbatore
